@@ -1,0 +1,317 @@
+/* Reset & base */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  color: #333;
+  background: #fff;
+  scroll-behavior: smooth;
+}
+
+/* Header */
+header {
+  background: #3e2723;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo i {
+  color: #ffc107;
+  margin-right: 8px;
+}
+
+nav ul {
+  display: flex;
+  gap: 18px;
+  list-style: none;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #ffcc80;
+}
+
+/* Hero (brown top) */
+.hero {
+  background: #3e2723;;
+  color: #fff;
+  text-align: center;
+  padding: 100px 16px;
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  margin-bottom: 16px;
+  color: #f3e6d9;
+}
+
+.btn {
+  background: #ffcc80;
+  color: #3e2723;
+  padding: 10px 18px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* Sections */
+.section {
+  padding: 60px 6%;
+}
+
+.white-bg {
+  background: #fff;
+}
+
+/* Destinations grid */
+.destinations-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: transform 0.22s;
+}
+
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  display: block;
+}
+
+.card h2 {
+  background: #4e342e;
+  color: #fff;
+  padding: 10px;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+/* Plans */
+.plans {
+  background: #efebe9;
+}
+
+.plans-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.plan {
+  background: #fff;
+  padding: 18px;
+  border-radius: 12px;
+  width: 250px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: transform 0.22s;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.plan h3 {
+  color: #4e342e;
+  margin: 0;
+}
+
+.plan p {
+  color: #5d4037;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.plan button {
+  margin-top: auto;
+  background: #6d4c41;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.plan button:hover {
+  background: #3e2723;
+}
+
+/* featured plan */
+.featured {
+  background: #d7ccc8;
+}
+
+/* Contact */
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.contact input,
+.contact textarea {
+  padding: 10px;
+  border: 1px solid #cfcfcf;
+  border-radius: 8px;
+  font-size: 1rem;
+  width: 100%;
+}
+
+.contact button {
+  background: #6d4c41;
+  color: #fff;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Footer */
+footer {
+  background: #4e342e;
+  color: #fff;
+  text-align: center;
+  padding: 16px;
+}
+
+/* Modal (booking) */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 200;
+}
+
+.modal[aria-hidden="false"] {
+  display: flex;
+}
+
+.modal-content {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  max-width: 480px;
+  width: 100%;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+  text-align: left;
+}
+
+.modal-content h2 {
+  color: #3e2723;
+  margin-bottom: 8px;
+}
+
+.modal-content p {
+  color: #5d4037;
+  margin-bottom: 12px;
+}
+
+.booking-links {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 12px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.booking-links li {
+  margin: 0;
+}
+
+.booking-links a {
+  display: inline-block;
+  background: #8d6e63;
+  color: #fff;
+  padding: 10px 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.18s;
+}
+
+.booking-links a:hover {
+  background: #5d4037;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.modal-actions .primary {
+  background: #2e7d32;
+  color: #fff;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.modal-actions .secondary {
+  background: #6d4c41;
+  color: #fff;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.modal-actions button:hover {
+  opacity: 0.95;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .hero {
+    padding: 64px 12px;
+  }
+
+  .card img {
+    height: 120px;
+  }
+
+  .plan {
+    width: 100%;
+  }
+
+  nav ul {
+    gap: 12px;
+  }
+}
